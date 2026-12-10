@@ -55,8 +55,29 @@ void AVWnd::MessageReceived(BMessage *message)
 	switch(message->what)
 	{
 	case B_KEY_DOWN:
-		DispatchMessage(message, m_view);
+	{
+		// Cursor keys move between images.
+		// Handle them here so they work even when the view has no focus.
+		const char *bytes(NULL);
+		if(message->FindString("bytes", &bytes) == B_OK && bytes != NULL)
+		{
+			switch(bytes[0])
+			{
+			case B_LEFT_ARROW:
+			case B_DOWN_ARROW:
+				m_view->Prev(true);
+				break;
+			case B_RIGHT_ARROW:
+			case B_UP_ARROW:
+				m_view->Next(true);
+				break;
+			default:
+				DispatchMessage(message, m_view);
+				break;
+			}
+		}
 		break;
+	}
 	case AV_FILE_OPEN:
 		m_panel->Show();
 		break;

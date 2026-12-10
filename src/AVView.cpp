@@ -438,9 +438,13 @@ void AVView::KeyDown(const char *bytes, int32 numBytes)
 	switch(bytes[0])
 	{
 	case B_PAGE_UP:
+	case B_LEFT_ARROW:
+	case B_DOWN_ARROW:
 		Prev(true);
 		break;
 	case B_PAGE_DOWN:
+	case B_RIGHT_ARROW:
+	case B_UP_ARROW:
 		Next(true);
 		break;
 	}

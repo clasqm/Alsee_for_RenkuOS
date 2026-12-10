@@ -8,7 +8,8 @@ This is a small image viewer with Previous/Next functions, drag and drop support
 Notes:
 
 General:
-o	You can use page up for previous and page down for next.
+o	Use the left or down cursor key for previous, and the right or up cursor
+	key for next.  Page up and page down also work.
 o	When clicking on previous or next, the cursor stays over the button.
 o	You will have to associate the file types with AlSee yourself via
 	the FileTypes preferences panel.
