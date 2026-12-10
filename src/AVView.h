@@ -6,6 +6,9 @@
 
 #include <View.h>
 #include <Bitmap.h>
+#include <Entry.h>
+#include <List.h>
+#include <OS.h>
 #include <StorageKit.h>
 #include <String.h>
 #include <Debug.h>

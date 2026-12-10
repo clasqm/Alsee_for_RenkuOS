@@ -24,3 +24,7 @@ o	Checking No Resize override Maintain Ratio because the window
 	does not change size or position, therefore cannot maintain a ratio.
 o	You can click and drag the image around inside the window to view
 	more of it and resize the window yourself.
+
+Build (RenkuOS x86_64):
+	mkdir build && cd build && cmake .. && make
+	The binary is build/AlSee. make clean removes the objects.

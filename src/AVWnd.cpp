@@ -6,6 +6,11 @@
 #include <MenuItem.h>
 #include <FilePanel.h>
 #include <Alert.h>
+#include <File.h>
+#include <FindDirectory.h>
+#include <Path.h>
+#include <StorageKit.h>
+#include <String.h>
 #include "AVWnd.h"
 #include "avdefs.h"
 #include "libalci.h"
@@ -172,6 +177,6 @@ void AVWnd::SetRes(BString which, bool on)
 	find_directory(B_USER_SETTINGS_DIRECTORY, &settingsFile);
 	settingsFile.Append("AlSee");
 	
-	BFile(settingsFile.Path(), B_READ_ONLY | B_CREATE_FILE).Unset();
+	// SetAttrInt32() creates the file when it is not there yet
 	SetAttrInt32(settingsFile.Path(), which.String(), on);
 }

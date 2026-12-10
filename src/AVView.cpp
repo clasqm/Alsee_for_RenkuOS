@@ -1,8 +1,13 @@
 // Author:	Ryan Westphal
 // Desc:	Code for the view
 
+#include <Application.h>
 #include <Debug.h>
+#include <Directory.h>
+#include <Entry.h>
 #include <GameKit.h>
+#include <Path.h>
+#include <Screen.h>
 #include "AVView.h"
 #include "AVWnd.h"
 #include "libalci.h"

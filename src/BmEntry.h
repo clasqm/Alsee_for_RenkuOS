@@ -5,7 +5,8 @@
 #define __BMENTRY_H__
 
 #include <Bitmap.h>
-#include <SupportKit.h>
+#include <String.h>
+#include <SupportDefs.h>
 
 class BmEntry
 {

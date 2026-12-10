@@ -4,6 +4,7 @@
 #include <Window.h>
 #include <MenuBar.h>
 #include <FilePanel.h>
+#include <String.h>
 #include "AVView.h"
 
 class AVWnd : public BWindow
