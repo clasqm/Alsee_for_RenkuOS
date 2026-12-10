@@ -40,8 +40,9 @@ BBitmap* FetchBitmap(const char* filename)
 	BBitmap* bitmap = NULL;
 
 	// Let the roster pick the input format and hand back a bitmap
-	if (roster->Translate(&file, NULL, NULL, B_TRANSLATOR_BITMAP,
-			&stream) != B_OK)
+	// Translate(source, info, ioExtension, destination, wantOutType)
+	if (roster->Translate(&file, NULL, NULL, &stream,
+			B_TRANSLATOR_BITMAP) != B_OK)
 		return NULL;
 
 	if (stream.DetachBitmap(&bitmap) != B_OK)
