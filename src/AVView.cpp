@@ -33,7 +33,7 @@ void AVView::MessageReceived(BMessage *message)
 	if(message->WasDropped())
 	{
 		// For when someone drops a file on us
-		temp = new BMessage(message);
+		temp = new BMessage(*message);
 		temp->what = B_REFS_RECEIVED;
 		be_app->PostMessage(temp);
 	}
@@ -177,8 +177,9 @@ void AVView::NewBitmap(entry_ref ref)
 	BDirectory dir(path.Path());
 	
 	// Kill old entries
-	while(m_list.CountItems() > 0)
-		delete m_list.RemoveItem((int32)0);
+	for(int32 i = 0; i < m_list.CountItems(); i++)
+		delete (entry_ref*)m_list.ItemAt(i);
+	m_list.MakeEmpty();
 
 	// Get all the entries in the directory	
 	while(dir.GetNextRef(&buf) != B_ENTRY_NOT_FOUND)
