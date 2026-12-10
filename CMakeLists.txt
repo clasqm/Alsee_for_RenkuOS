@@ -19,4 +19,5 @@ target_include_directories(AlSee PRIVATE src)
 # libbe: Application, Interface, Storage and Support kits
 # libtranslation: BTranslatorRoster and BBitmapStream (image loading)
 # libgame: set_mouse_position()
-target_link_libraries(AlSee PRIVATE be translation game)
+# libtracker: BFilePanel
+target_link_libraries(AlSee PRIVATE be translation game tracker)
