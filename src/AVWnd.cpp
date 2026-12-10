@@ -17,7 +17,7 @@
 
 AVWnd::AVWnd(BRect frame) : BWindow(frame, "AVWnd", B_TITLED_WINDOW, B_NOT_ZOOMABLE | B_NOT_RESIZABLE)
 {
-	SetTitle("AlciView");
+	SetTitle("Drop a picture on me!");
 	CreateMenus();
 	
 	// Make the view start lower than the menubar

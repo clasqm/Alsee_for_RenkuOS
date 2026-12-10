@@ -7,7 +7,8 @@
 
 AVApp::AVApp() : BApplication("application/x-vnd.Alci-AlSee")
 {
-	m_wnd = new AVWnd(BRect(100, 100, 400, 300));
+	// Wide enough for the "Drop a picture on me!" title
+	m_wnd = new AVWnd(BRect(100, 100, 460, 300));
 	m_wnd->Show();
 }
 
