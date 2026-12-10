@@ -1,6 +1,7 @@
 // Author:	Ryan Westphal
 // Desc:	Implementation of Bitmap wrapper class
 
+#include <Debug.h>
 #include "BmEntry.h"
 
 BmEntry::BmEntry() : m_data(NULL), m_index(-1)
